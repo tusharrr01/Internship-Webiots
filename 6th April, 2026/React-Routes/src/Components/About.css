@@ -1,0 +1,16 @@
+.main{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+}
+.left{
+    width: 40%;
+}   
+.right{
+    width: 40%;
+}
+.right img{
+    width: 100%;    
+    height: auto;
+}

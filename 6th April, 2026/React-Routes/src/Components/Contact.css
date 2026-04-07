@@ -1,0 +1,99 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+.contact {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  position: relative;
+  background-color: #3765fc8a;
+  padding: 7px;
+  width: 35%;
+  height: 200px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin: auto;
+  text-align: center;
+  display: flex;
+  gap: 15px;
+}
+
+.card .form {
+  width: 55%;
+  height: 100%;
+  /* background-color: #92a8f08a; */
+  border-radius: 3%;
+  border: 1px solid #92a8f08a;
+  /* display: flex; */
+  flex-direction: column;
+  gap: 10px;
+  
+  align-items: center;
+  justify-content: center;
+}
+
+.form input{
+    width: 80%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 6px;
+    padding: 4px 3px;
+    margin-top: 10px;
+}
+
+.form textarea{
+    width: 80%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 10px;
+    font-size: 6px;
+    padding: 4px 3px;
+    margin-top: 10px;
+}
+.form .button button{
+    font-size:6px;
+    padding: 2px 3px;
+    text-align: start;
+    background-color: #456cec8a;
+    border: 0.5px solid #5555758a;
+    border-radius: 2px;
+    display: block;
+    align-items: start;
+    margin-left: 10px;
+    margin-top: 5px;
+    
+    
+    /* align-items: start; */
+}
+.form button:active{
+    background-color: #708de98a;
+}
+
+
+.card .detail {
+  padding: 12px 0;
+  width: 40%;
+  background-color: #cfebf0;
+  border-radius: 3%;
+  display: flex;
+  flex-direction: column;
+  font-size: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.detail div{
+    padding: 12px 20px;
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    justify-content: center;
+}
